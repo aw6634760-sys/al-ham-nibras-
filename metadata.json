@@ -1,0 +1,6 @@
+{
+  "name": "Al-Ham Nibras",
+  "description": "Fast AI-powered exam paper extraction, smart auto-capture checking, student grouping, and offline result portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
